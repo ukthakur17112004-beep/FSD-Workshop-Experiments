@@ -1,0 +1,8 @@
+{
+  "name": "experiment-02-file-handling",
+  "version": "1.0.0",
+  "main": "file-crud.js",
+  "scripts": {
+    "start": "node file-crud.js"
+  }
+}

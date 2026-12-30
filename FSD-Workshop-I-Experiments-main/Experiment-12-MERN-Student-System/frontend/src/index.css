@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; }
+main { max-width: 640px; margin: auto; }
+form { display: flex; flex-wrap: wrap; gap: 8px; }
+input, button { padding: 8px 10px; font: inherit; }
+ul { padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid #ddd; }

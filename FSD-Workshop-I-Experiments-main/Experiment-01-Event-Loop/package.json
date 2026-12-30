@@ -1,0 +1,8 @@
+{
+  "name": "experiment-01-event-loop",
+  "version": "1.0.0",
+  "main": "event-demo.js",
+  "scripts": {
+    "start": "node event-demo.js"
+  }
+}
